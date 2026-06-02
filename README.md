@@ -14,7 +14,7 @@ ScreenUtil (Responsive UI)
 
 📦 Installation & Setup
 1 : Clone Repository
-- git clone https://github.com/your-username/shopsphere.git
+- git clone https://github.com/PinoGolakiya/shopsphere.git
 -  cd shopsphere
 2 : Install Dependencies
 - flutter pub get
